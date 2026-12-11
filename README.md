@@ -3,7 +3,7 @@ Psychological Cross-Domain Discovery
 
 ## Overview
 
-Psychological Cross-Domain Discovery is a computational research framework which employs natural language processing (NLP) and statistical modeling to investigate similarities, associations, and potential connections between research domains using scientific literature.cIt is designed to accommodate additional machine learning and graph-based approaches, as well as the analysis of assessment instruments.
+Psychological Cross-Domain Discovery is a computational research framework which employs natural language processing (NLP) and statistical modeling to investigate similarities, associations, and potential connections between research domains using scientific literature.It is designed to accommodate additional machine learning and graph-based approaches, as well as the analysis of assessment instruments.
 
 Initially developed using solitude and gerotranscendence, the framework is designed to support the investigation of other psychological constructs and research domains.
 
