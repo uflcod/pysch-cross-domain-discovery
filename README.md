@@ -1,11 +1,11 @@
-# Pysch Cross-domain Discovery 
+# Psych Cross-Domain Discovery 
 Psychological Cross-Domain Discovery
 
 ## Overview
 
-Psychological Cross-Domain Discovery is a computational research framework which employs natural language processing (NLP) and statistical modeling to investigate similarities, associations, and potential connections between research domains using scientific literature.It is designed to accommodate additional machine learning and graph-based approaches, as well as the analysis of assessment instruments.
+Psychological Cross-Domain Discovery is a computational research framework that employs natural language processing (NLP) and statistical modeling to investigate similarities, associations, and potential connections between research domains using scientific literature. It is designed to accommodate additional machine learning and graph-based approaches, as well as the analysis of assessment instruments.
 
-Initially developed using solitude and gerotranscendence, the framework is designed to support the investigation of other psychological constructs and research domains.
+Initially developed to investigate solitude and gerotranscendence, the framework can be extended to other psychological constructs and research domains.
 
 ## Objectives
 
@@ -14,7 +14,7 @@ Initially developed using solitude and gerotranscendence, the framework is desig
 - Investigate domain-specific characteristics and statistical associations.
 - Explore semantic and conceptual overlap.
 - Investigate contextual relationships and potential cross-domain connections.
-- Support computational and reproducible cross-domain research.
+- Support reproducible computational cross-domain research.
 
 ## Methodology
 
@@ -42,25 +42,35 @@ Additional analytical methods are being developed and will be incorporated as in
 
 Create a Python virtual environment:
 
-`python3 -m venv .venv`
+```bash
+python3 -m venv .venv
+```
 
 Activate the environment:
 
-`source .venv/bin/activate`
+```bash
+source .venv/bin/activate
+```
 
 Install the required dependencies:
 
-`pip install -r requirements.txt`
+```bash
+pip install -r requirements.txt
+```
 
 ## Usage
 
-PDF Extraction
+Extract text from PDFs:
 
-`python preprocessing/pdf_extractor.py`
+```bash
+python preprocessing/pdf_extractor.py
+```
 
-Launch the Application
+Launch the application:
 
-`streamlit run app.py`
+```bash
+streamlit run app.py
+```
 
 The Streamlit interface is designed to support research domain selection, document uploads, analytical method selection, and result exploration.
 
